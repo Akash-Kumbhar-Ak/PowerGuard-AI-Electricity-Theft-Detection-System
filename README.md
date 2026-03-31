@@ -427,4 +427,13 @@ Built with ❤️ for smarter energy management
 
 **PowerGuard AI** — Protecting the grid, one meter at a time.
 
+---
+
+### 👨‍💻 Author
+
+**Akash Kumbhar**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akash%20Kumbhar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-kumbhar-67540a22a/)
+[![Instagram](https://img.shields.io/badge/Instagram-akash__kumbhar______-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/akash_kumbhar______)
+
 </div>
